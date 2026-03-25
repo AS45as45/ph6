@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --color-primary-theme: var(--primary-color);
+  --color-primary-theme-dark: color-mix(in srgb, var(--primary-color), black 20%);
+  --color-primary-theme-light: color-mix(in srgb, var(--primary-color), white 90%);
+  --color-secondary-theme: var(--secondary-color);
+  --color-secondary-theme-dark: color-mix(in srgb, var(--secondary-color), black 20%);
+  --color-secondary-theme-light: color-mix(in srgb, var(--secondary-color), white 90%);
+}
+
+@layer base {
+  :root {
+    --primary-color: #10b981;
+    --secondary-color: #3b82f6;
+  }
+  html {
+    direction: rtl;
+    font-family: var(--font-sans);
+  }
+}
+
+.arabic-font {
+  font-family: 'Cairo', sans-serif;
+}
+

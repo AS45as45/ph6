@@ -1,0 +1,98 @@
+217:    if (savedLogin === 'true') {
+224:    if (posSearch.length >= 6) {
+226:      if (drug) {
+228:        if (drugBatches.length > 0) {
+244:    if (currentUser) {
+253:      // Only log if not already logged for today
+257:      if (!alreadyLogged) {
+270:        if (isLate) {
+275:        // Check for overtime if they are still logged in past shift end
+280:        if (now > shiftEndTime && !alreadyLogged.isOvertime) {
+282:          if (overtimeMinutes > 0) {
+301:    // For demo purposes, if they use 1234/1234, log in as admin
+302:    if (username === '1234' && password === '1234') {
+305:      if (rememberMe) {
+312:    if (user) {
+313:      if (user.status === 'restricted') {
+320:      if (rememberMe) {
+344:    if (price === undefined || price === null) return '0 د.ع';
+349:    if (value > 0 && value < 1000) {
+356:    if (drug) {
+361:      if (latestBatch) {
+385:    if (!quickStockDrug) return;
+418:    if (!prescriptionPatient.trim() || prescriptionCart.length === 0) {
+426:    if (prescriptionDiscountType === 'percent') {
+428:    } else if (prescriptionDiscountType === 'amount') {
+455:    if (prescriptionPaymentMethod === 'debt') {
+468:    if (!patients.includes(prescriptionPatient)) {
+486:    if (existing) {
+500:    if (prescriptionSearch.length >= 6) {
+502:      if (drug) {
+504:        if (drugBatches.length > 0) {
+519:    if (!newUser.name || !newUser.username || !newUser.role) return;
+541:    if (!newSubstitute.name || !newSubstitute.agreedPrice || !newSubstitute.replacedPharmacistName) {
+573:    if (!newPatientRequest.patientName || !newPatientRequest.drugName) return;
+605:    if (currentUser?.role !== 'admin') return;
+618:    if (!editingUser) return;
+631:    if (type === 'expired') {
+634:    } else if (type === 'nearExpiry') {
+645:    if (printWindow) {
+697:    if (printWindow) {
+743:    if (!newTransaction.amount || !newTransaction.description) return;
+786:    if (adminAuthPassword === adminOverrideCode || currentUser?.role === 'admin') {
+787:      if (adminAuthAction) adminAuthAction();
+791:      // Generate a new code after successful use if it was used by a non-admin
+792:      if (currentUser?.role !== 'admin') {
+802:    if (currentUser?.role === 'admin') {
+812:      if (saleId) {
+814:      } else if (customerName) {
+825:    if (!selectedSupplierDebtId || supplierPaymentAmount <= 0) return;
+829:      if (debtTransaction) {
+830:        if (supplierPaymentAmount >= debtTransaction.amount) {
+864:      if (transactionId) {
+875:    if (!newDrug.commercialName || !newDrug.scientificName || !newDrug.purchasePrice || !newDrug.sellPrice) {
+898:      supplierId: newDrug.supplierId || 's1', // Default to first supplier if not set
+949:    if (!editingDrug) return;
+983:    if (!purchaseForm.drugId || !purchaseForm.batchNumber || (purchaseForm.quantityBoxes <= 0 && purchaseForm.quantityStrips <= 0)) {
+1083:      if (count > maxSales) {
+1120:    // Check if adding this item would leave less than 1 box in stock
+1129:        if (!b) return acc;
+1137:    if (totalStrips - (stripsInCart + stripsToAdd) < batch.stripsPerBox) {
+1144:    if (existing) {
+1163:    if (cart.length === 0) return;
+1165:    if (paymentMethod === 'debt' && !patientName.trim()) {
+1176:    if (!pendingPaymentMethod) return;
+1181:    if (discountType === 'percent') {
+1183:    } else if (discountType === 'amount') {
+1211:      if (cartItem) {
+1212:        if (cartItem.unit === 'box') {
+1230:    if (shouldPrint) {
+1239:  if (!isLoggedIn) {
+1523:                          if (input) input.focus();
+1659:                                if (val > 0) {
+1679:                                if (val > 0) {
+1914:                              if (sciCompare !== 0) return sciCompare;
+1917:                              if (comCompare !== 0) return comCompare;
+1972:                          if (select) select.focus();
+2231:                          if (inventoryFilter === 'expired') return new Date(batch.expiryDate) < new Date();
+2232:                          if (inventoryFilter === 'nearExpiry') {
+2356:                            if (printContent) {
+2358:                              if (printWindow) {
+2523:                                            if (drugBatch) addToPrescriptionCart(drug, drugBatch);
+2551:                                  if (input) input.focus();
+2658:                                if (prescriptionCart.length === 0) {
+2665:                                if (prescriptionDiscountType === 'percent') {
+2667:                                } else if (prescriptionDiscountType === 'amount') {
+2731:                                        if (sale) {
+3120:                              if (e.target.value.length === 11) {
+3155:                            if (template) { setEditingTemplate(template); setShowTemplateModal(true); }
+3170:                          if (editingTemplate) {
+3333:                      if (file) {
+3399:                            if (e.target.value !== 'custom') {
+3662:                          if (e.target.value !== 'custom') {
+3735:                          if (e.target.value.length >= 6) handleQuickStockScan(e.target.value);
+4077:                      <div className="text-3xl font-serif text-emerald-600 mb-4 italic">Rx</div>
+4105:                        <p className="mt-8 font-serif italic text-slate-300">Signature</p>
+4129:                    if (printWindow) {
+4157:                              .font-serif { font-family: serif; }
+4361:                      if (debtType === 'customer') {

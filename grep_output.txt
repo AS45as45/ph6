@@ -1,0 +1,56 @@
+308:      return;
+316:        return;
+344:    if (price === undefined || price === null) return '0 د.ع';
+345:    return `${price.toLocaleString('ar-IQ')} د.ع`;
+385:    if (!quickStockDrug) return;
+421:      return;
+519:    if (!newUser.name || !newUser.username || !newUser.role) return;
+544:      return;
+573:    if (!newPatientRequest.patientName || !newPatientRequest.drugName) return;
+605:    if (currentUser?.role !== 'admin') return;
+618:    if (!editingUser) return;
+639:        return expiry > new Date() && expiry < threeMonthsFromNow;
+671:                  return `
+693:      return totalBoxes < d.minStockLevel;
+723:                  return `
+743:    if (!newTransaction.amount || !newTransaction.description) return;
+763:    return /^07[789]\d{8}$/.test(phone);
+825:    if (!selectedSupplierDebtId || supplierPaymentAmount <= 0) return;
+878:      return;
+949:    if (!editingDrug) return;
+986:      return;
+1054:      return totalBoxes < d.minStockLevel;
+1062:      return expiry > new Date() && expiry < threeMonthsFromNow;
+1090:    return {
+1129:        if (!b) return acc;
+1130:        return acc + (item.unit === 'box' ? item.quantity * b.stripsPerBox : item.quantity);
+1140:      return;
+1163:    if (cart.length === 0) return;
+1168:      return;
+1176:    if (!pendingPaymentMethod) return;
+1213:          return { ...b, quantityBoxes: b.quantityBoxes - cartItem.quantity, quantityStrips: b.quantityStrips - (cartItem.quantity * b.stripsPerBox) };
+1215:          return { ...b, quantityStrips: b.quantityStrips - cartItem.quantity, quantityBoxes: Math.floor((b.quantityStrips - cartItem.quantity) / b.stripsPerBox) };
+1218:      return b;
+1240:    return (
+1274:  return (
+1540:                        return (
+1625:                          return (
+1812:                          return (
+1910:                              return totalBoxes < d.minStockLevel;
+1914:                              if (sciCompare !== 0) return sciCompare;
+1917:                              if (comCompare !== 0) return comCompare;
+1919:                              return a.type.localeCompare(b.type);
+1923:                              return (
+2231:                          if (inventoryFilter === 'expired') return new Date(batch.expiryDate) < new Date();
+2236:                            return expiry > new Date() && expiry < threeMonths;
+2238:                          return true;
+2244:                          return (
+2519:                                      return (
+2582:                                return (
+2661:                                  return;
+2903:                      return (
+3925:                      return (
+4041:                          return (
+4081:                          return (
+4795:  return (
+4814:  return (
